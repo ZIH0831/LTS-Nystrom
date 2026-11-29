@@ -1,2 +1,2 @@
-# LTS-Nystrom
-Replication code for the paper: Return Prediction with Leverage Time-Series Nyström
+# LTS-Nyström
+Replication Data and Code: Return Prediction with Leverage Time-Series Nyström
